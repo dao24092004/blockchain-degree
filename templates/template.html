@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { 
+            font-family: 'Times New Roman', serif; 
+            padding: 40px; 
+            text-align: center; 
+            background-color: #fff;
+        }
+        .border-container { 
+            border: 10px double #b71c1c; 
+            padding: 30px; 
+            height: 650px; 
+            position: relative; 
+            box-sizing: border-box;
+        }
+        .title { 
+            font-size: 36px; 
+            font-weight: bold; 
+            color: #b71c1c; 
+            margin: 15px 0; 
+            text-transform: uppercase; 
+        }
+        .student-name { 
+            font-size: 32px; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            margin: 10px 0;
+            color: #000;
+        }
+        .info-table { 
+            width: 85%; 
+            margin: 20px auto; 
+            font-size: 18px; 
+            text-align: left; 
+            line-height: 1.6;
+        }
+        .footer { 
+            margin-top: 50px; 
+            display: flex; 
+            justify-content: flex-end; /* Chỉ căn phải */
+            padding-right: 60px; 
+        }
+        .sign-block { 
+            text-align: center; 
+            position: relative; 
+            width: 300px;
+        }
+        .signature-img { 
+            width: 150px; 
+            display: block; 
+            margin: 10px auto; 
+        }
+        .sub-text {
+            font-size: 16px;
+            font-style: italic;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="border-container">
+        <h4 style="margin-bottom: 5px; text-transform: uppercase;">Cộng hòa Xã hội Chủ nghĩa Việt Nam</h4>
+        <p style="margin-top: 0; font-weight: bold; font-size: 14px;">Độc lập - Tự do - Hạnh phúc</p>
+        
+        <hr style="width: 150px; border-top: 2px solid #555;">
+
+        <div class="title">{{DEGREE_NAME}}</div>
+        
+        <div class="sub-text">Cấp cho sinh viên / Conferred to:</div>
+        <div class="student-name">{{STUDENT_NAME}}</div>
+
+        <table class="info-table">
+            <tr>
+                <td width="55%">Ngày sinh: {{DOB}}</td>
+                <td>Xếp loại: <b>{{CLASSIFICATION}}</b></td>
+            </tr>
+            <tr>
+                <td>Ngành: {{MAJOR}}</td>
+                <td>Năm tốt nghiệp: {{YEAR}}</td>
+            </tr>
+            <tr>
+                <td>Số hiệu: <b>{{SERIAL_NUMBER}}</b></td>
+                <td>MSSV: {{REG_NO}}</td>
+            </tr>
+        </table>
+
+        <div class="footer">
+            <div class="sign-block">
+                <p style="margin-bottom: 5px;">Hà Nội, ngày {{DAY}} tháng {{MONTH}} năm {{YEAR_NOW}}</p>
+                <b style="font-size: 18px;">HIỆU TRƯỞNG</b>
+                
+                <div style="height: 120px; display: flex; align-items: center; justify-content: center;">
+                    {{SIGNATURE_IMG}}
+                </div>
+                
+                <b>PGS. TS. Nguyễn Văn Hiệu Trưởng</b>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
